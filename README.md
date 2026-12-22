@@ -11,7 +11,7 @@ TODO: write more detailed readme
 - iOS 13.0 or newer
 
 ## AI disclosure
-TODO: write AI disclosure
+Most of the code in this repository was AI-assisted/generated. All of the AI-assisted/generated code was reviewed and tested.
 
 ## Credits
 TODO: credits
